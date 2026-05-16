@@ -43,11 +43,16 @@ This project performs:
 ## 📂 Project Structure
 
 Real-Time-Object-Detection/
+
  main.py
+ 
  lidar_with_pose.csv
+ 
  screenshots/
  outputs/
+ 
  yolov8n.pt
+ 
  README.md
 
 
@@ -90,7 +95,9 @@ Real-Time-Object-Detection/
  Zone -->  Distance 
 
  Critical --  <1.5m 
+ 
  Warning --  <3.0m 
+ 
  Caution --  <5.5m 
 
 
