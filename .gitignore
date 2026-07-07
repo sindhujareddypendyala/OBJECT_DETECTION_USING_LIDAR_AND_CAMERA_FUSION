@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Environment
+venv/
+.env
+
+# YOLO outputs
+runs/
+outputs/
+
+# Models
+*.pt
+
+# Dataset
+dataset/images/
+dataset/labels/
+dataset/train/
+dataset/valid/
+dataset/test/
+
+# LiDAR raw data
+*.bin
+*.csv
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+requirements.txt
+yolov8n.pt

@@ -1,0 +1,10 @@
+path: C:/Users/sindh/OneDrive/Desktop/Lidar_project/dataset
+train: images/train
+val: images/val
+names:
+  0: Car
+  1: Pedestrian
+  2: Cyclist
+  3: Truck
+  4: Bus
+  5: Motorcycle
